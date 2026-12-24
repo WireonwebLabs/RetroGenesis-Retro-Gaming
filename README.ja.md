@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/RetroGenesis-Retro-Gaming?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/RetroGenesis-Retro-Gaming/total?style=flat-square" alt="Downloads" /></p>
 
-**RetroGenesis** — Play classic 16-bit arcade games, action adventures, and sports.
+**RetroGenesis** — クラシックな 16 ビット アーケード ゲーム、アクション アドベンチャー、スポーツをプレイします。
 
-[**⬇ Download RetroGenesis APK**](https://github.com/WireonwebLabs/RetroGenesis-Retro-Gaming/releases/download/v15/RetroGenesis-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/RetroGenesis-Retro-Gaming/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/retrogenesis)
+[**⬇ RetroGenesis APK をダウンロード**](https://github.com/WireonwebLabs/RetroGenesis-Retro-Gaming/releases/download/v15/RetroGenesis-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/RetroGenesis-Retro-Gaming/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/retrogenesis)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="RetroGenesis banner" />
@@ -22,12 +22,11 @@
 
 ## 主な機能
 
-- **Key Features:** Comprehensive 16-Bit Library: Explore a diverse arcade collection featuring action, fighting, driving, puzzle, and sports genres.
-- **Customizable Touch Controls:** Enjoy responsive on-screen directional controls engineered for precise inputs and smooth combo execution.
-- **Seamless Progress Tracking:** Save your milestone progress effortlessly and pick up right where you left off across your favorite arcade titles.
-- **Storage-Friendly Container:** Highly optimized app design ensures maximum performance while taking up minimal local storage space on your device.
-- **Diverse Arcade Categories:** High-Speed Action: Navigate dynamic platformers, dodge obstacles, and master timed jumps across retro worlds.
-- **Competitive Sports & Racing:** Take the field or hit the track with classic 16-bit styled baseball, football, and motor racing simulations.
+- **カスタマイズ可能なタッチコントロール:** 正確な入力とスムーズなコンボ実行のために設計された、応答性の高い画面上の方向コントロールをお楽しみください。
+- **シームレスな進捗状況の追跡:** マイルストーンの進行状況を簡単に保存し、お気に入りのアーケード タイトルを中断したところから再開できます。
+- **保管に優しいコンテナ:** 高度に最適化されたアプリ設計により、デバイス上のローカル ストレージ容量を最小限に抑えながら、最大のパフォーマンスが保証されます。
+- **ハイスピードアクション:** ダイナミックなプラットフォーマーをナビゲートし、障害物を回避し、レトロな世界をタイムリーにジャンプすることをマスターしましょう。
+- **競技スポーツとレース:** 古典的な 16 ビット スタイルの野球、サッカー、自動車レースのシミュレーションで、フィールドに出たりトラックに挑戦したりできます。
 
 ## インストール方法
 
@@ -40,4 +39,4 @@
 
 開発 [WireonwebLabs](https://wireonweblabs.netlify.app) · サポート: wireonweblabs@gmail.com
 
-<sub>キーワード: retrogenesis, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>キーワード: レトロジェネシス, レトロ＆アーケード, アンドロイドゲーム, レトロゲーム, アーケード, モバイルゲーム, apkダウンロード</sub>

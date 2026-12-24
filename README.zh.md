@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/RetroGenesis-Retro-Gaming?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/RetroGenesis-Retro-Gaming/total?style=flat-square" alt="Downloads" /></p>
 
-**RetroGenesis** — Play classic 16-bit arcade games, action adventures, and sports.
+**RetroGenesis** — 玩经典的 16 位街机游戏、动作冒险游戏和体育游戏。
 
-[**⬇ Download RetroGenesis APK**](https://github.com/WireonwebLabs/RetroGenesis-Retro-Gaming/releases/download/v15/RetroGenesis-v15.apk) · [全部版本](https://github.com/WireonwebLabs/RetroGenesis-Retro-Gaming/releases) · [官方网站](https://wireonweblabs.netlify.app/app/retrogenesis)
+[**⬇ 下载 RetroGenesis APK**](https://github.com/WireonwebLabs/RetroGenesis-Retro-Gaming/releases/download/v15/RetroGenesis-v15.apk) · [全部版本](https://github.com/WireonwebLabs/RetroGenesis-Retro-Gaming/releases) · [官方网站](https://wireonweblabs.netlify.app/app/retrogenesis)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="RetroGenesis banner" />
@@ -22,12 +22,11 @@
 
 ## 功能亮点
 
-- **Key Features:** Comprehensive 16-Bit Library: Explore a diverse arcade collection featuring action, fighting, driving, puzzle, and sports genres.
-- **Customizable Touch Controls:** Enjoy responsive on-screen directional controls engineered for precise inputs and smooth combo execution.
-- **Seamless Progress Tracking:** Save your milestone progress effortlessly and pick up right where you left off across your favorite arcade titles.
-- **Storage-Friendly Container:** Highly optimized app design ensures maximum performance while taking up minimal local storage space on your device.
-- **Diverse Arcade Categories:** High-Speed Action: Navigate dynamic platformers, dodge obstacles, and master timed jumps across retro worlds.
-- **Competitive Sports & Racing:** Take the field or hit the track with classic 16-bit styled baseball, football, and motor racing simulations.
+- **可定制的触摸控制:** 享受专为精确输入和流畅组合执行而设计的响应灵敏的屏幕方向控制。
+- **无缝进度跟踪:** 轻松保存您的里程碑进度，并从您最喜爱的街机游戏的中断处继续。
+- **易于存储的容器:** 高度优化的应用程序设计可确保最高性能，同时占用设备上最小的本地存储空间。
+- **高速动作:** 驾驶动态平台游戏，躲避障碍，并掌握穿越复古世界的定时跳跃。
+- **竞技体育和赛车:** 通过经典的 16 位风格的棒球、橄榄球和赛车模拟进入球场或赛道。
 
 ## 安装方法
 
@@ -40,4 +39,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: retrogenesis, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>关键词: 逆发生, 复古与街机, 安卓游戏, 复古游戏, 拱廊, 手机游戏, apk下载</sub>

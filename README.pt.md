@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/RetroGenesis-Retro-Gaming?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/RetroGenesis-Retro-Gaming/total?style=flat-square" alt="Downloads" /></p>
 
-**RetroGenesis** — Play classic 16-bit arcade games, action adventures, and sports.
+**RetroGenesis** — Jogue jogos clássicos de arcade de 16 bits, aventuras de ação e esportes.
 
-[**⬇ Download RetroGenesis APK**](https://github.com/WireonwebLabs/RetroGenesis-Retro-Gaming/releases/download/v15/RetroGenesis-v15.apk) · [Todas as versões](https://github.com/WireonwebLabs/RetroGenesis-Retro-Gaming/releases) · [Site](https://wireonweblabs.netlify.app/app/retrogenesis)
+[**⬇ Baixar RetroGenesis APK**](https://github.com/WireonwebLabs/RetroGenesis-Retro-Gaming/releases/download/v15/RetroGenesis-v15.apk) · [Todas as versões](https://github.com/WireonwebLabs/RetroGenesis-Retro-Gaming/releases) · [Site](https://wireonweblabs.netlify.app/app/retrogenesis)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="RetroGenesis banner" />
@@ -22,12 +22,11 @@
 
 ## Recursos
 
-- **Key Features:** Comprehensive 16-Bit Library: Explore a diverse arcade collection featuring action, fighting, driving, puzzle, and sports genres.
-- **Customizable Touch Controls:** Enjoy responsive on-screen directional controls engineered for precise inputs and smooth combo execution.
-- **Seamless Progress Tracking:** Save your milestone progress effortlessly and pick up right where you left off across your favorite arcade titles.
-- **Storage-Friendly Container:** Highly optimized app design ensures maximum performance while taking up minimal local storage space on your device.
-- **Diverse Arcade Categories:** High-Speed Action: Navigate dynamic platformers, dodge obstacles, and master timed jumps across retro worlds.
-- **Competitive Sports & Racing:** Take the field or hit the track with classic 16-bit styled baseball, football, and motor racing simulations.
+- **Controles de toque personalizáveis:** Desfrute de controles direcionais responsivos na tela, projetados para entradas precisas e execução suave de combos.
+- **Acompanhamento contínuo do progresso:** Salve seu progresso histórico sem esforço e continue de onde parou com seus títulos de arcade favoritos.
+- **Recipiente de fácil armazenamento:** O design de aplicativo altamente otimizado garante desempenho máximo enquanto ocupa espaço mínimo de armazenamento local em seu dispositivo.
+- **Ação em alta velocidade:** Navegue em plataformas dinâmicas, desvie de obstáculos e domine saltos cronometrados em mundos retrô.
+- **Esportes e corridas competitivas:** Entre em campo ou vá para a pista com simulações clássicas de beisebol, futebol americano e automobilismo de 16 bits.
 
 ## Como instalar
 
@@ -40,4 +39,4 @@
 
 Criado por [WireonwebLabs](https://wireonweblabs.netlify.app) · Suporte: wireonweblabs@gmail.com
 
-<sub>Palavras-chave: retrogenesis, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Palavras-chave: retrogênese, retrô e arcade, jogos android, jogos retrô, arcada, jogos para celular, baixar apk</sub>
